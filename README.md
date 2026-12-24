@@ -1,16 +1,19 @@
-## Hi there 👋
+# Mohammed Zubair Abdul Sattar
 
-<!--
-**zubairshaan/zubairshaan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior DevOps Engineer based in Riyadh, Saudi Arabia.
 
-Here are some ideas to get you started:
+- Completed Docker training
+- Currently studying a DevOps diploma at Al Nafi
+- Open to DevOps internship opportunities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Linux, Nginx, AWS EC2 basics, Docker, Bash, Apache, SSH, Git/GitHub
+
+## Projects
+- [docker-static-website](https://github.com/zubairshaan/docker-static-website) - Docker image running a static website in an Nginx container
+- [linux-server-setup](https://github.com/zubairshaan/linux-server-setup) - Linux users/permissions, Apache, services, logs, SSH hardening and monitoring
+- [aws-ec2-basics](https://github.com/zubairshaan/aws-ec2-basics) - EC2 Ubuntu, key pair, security groups, SSH and Nginx
+
+## Contact
+- Email: shaan.zubair@gmail.com
+- LinkedIn: https://www.linkedin.com/in/m-zubair-abdul-sattar-45ab78203
